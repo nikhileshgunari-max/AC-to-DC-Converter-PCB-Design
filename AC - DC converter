@@ -1,0 +1,28 @@
+PROJECT OVERVIEW-                                                                                                                                    This project involves the schematic design and PCB development of a 12V AC-to-DC converter using KiCad EDA software. The primary objective is to convert an alternating current (AC) input into a smoother direct current (DC) output through a full-wave bridge rectifier and capacitor filtering technique.  The circuit consists of four 1N4007 diodes arranged in a bridge configuration, a 1000 µF electrolytic capacitor for filtering, resistors, and an LED indicator for identifying the presence of the DC output. The project covers the fundamental stages of electronic hardware development, including circuit schematic creation, component selection, footprint assignment, PCB layout design, and 3D visualization.
+COMPONENTS USED-                                                                                                                                          1N4007 diodes,1000uF capacitor,2.2K resistor,10k resistor, LED, 2 pin screw terminals(2)
+Working Principle
+The converter operates through two primary stages:
+Stage 1: AC-to-DC Conversion
+The 12V AC input is supplied through the input terminal J1. Four 1N4007 diodes are connected in a bridge configuration to perform full-wave rectification.
+During each half-cycle of the AC input, two diodes conduct while the remaining two remain reverse-biased. This allows the current through the output load to flow in the same direction during both positive and negative half-cycles.
+Consequently, the alternating input is converted into pulsating DC.
+
+Stage 2: Filtering and Output Indication
+The rectified output is connected to a 1000 µF electrolytic capacitor (C1), which charges near the peaks of the rectified waveform and discharges between successive peaks.
+This reduces the voltage fluctuations, producing a smoother DC output.
+The 2.2 kΩ resistor (R1) limits the current flowing through the LED (D5), allowing it to indicate the presence of DC voltage. The 10 kΩ resistor (R2) is connected across the output terminals.
+The resulting output is available through connector J2.
+
+5. PCB Design and Implementation
+The circuit schematic was developed using KiCad EDA. After completing the schematic, the corresponding footprints were assigned to the components, and the PCB layout was developed.
+The PCB design incorporates:
+Dedicated AC input and DC output connectors.
+Through-hole component footprints.
+Component placement based on the circuit configuration.
+Silkscreen labels for component identification and terminal indication.
+A 3D PCB visualization to inspect component positioning and board arrangement.
+The 3D Viewer was used to examine the physical arrangement of the components and the overall appearance of the PCB.
+
+Conclusion
+The project demonstrates the design of a basic 12V AC-to-DC conversion circuit using a full-wave bridge rectifier and capacitor filter. It provided hands-on experience in electronic circuit development and PCB design using KiCad EDA.
+The project strengthened my understanding of fundamental power electronics concepts and provided practical exposure to the hardware design workflow, from schematic development to PCB visualization.
